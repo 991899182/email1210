@@ -1,3 +1,4 @@
+```json
 {
   "app": {
     "title": "0Email - 24小时匿名邮箱"
@@ -31,9 +32,9 @@
     "createRandom": "生成随机邮箱",
     "createCustom": "创建自定义邮箱",
     "address": "邮箱地址",
-    "customAddress": "自定义地址",
+    "customAddress": "自定义邮箱地址",
     "customAddressPlaceholder": "请输入自定义邮箱地址",
-    "expiresIn": "有效期剩余",
+    "expiresIn": "有效期",
     "expiresAt": "到期时间",
     "created": "创建时间",
     "timeLeft": "剩余时间",
@@ -63,7 +64,7 @@
     "deleteSavedSuccess": "已保存的邮箱删除成功",
     "confirmClearAllMailboxes": "确定要清空所有已保存的邮箱吗？（当前正在使用的邮箱不会被删除。）",
     "clearAll": "全部清空",
-    "clearAllSuccess": "所有已保存的邮箱均已清空",
+    "clearAllSuccess": "所有已保存的邮箱已清空",
     "clearAllFailed": "部分邮箱清空失败（{{count}}个）"
   },
   "email": {
@@ -75,22 +76,267 @@
     "autoRefreshOff": "自动刷新：已关闭",
     "from": "发件人",
     "to": "收件人",
-    "subject": "主题",
-    "date": "日期",
+    "subject": "邮件主题",
+    "date": "发送时间",
     "content": "邮件内容",
-    "attachments": "附件",
-    "attachmentsNotSupported": "暂不支持下载附件",
+    "attachments": "邮件附件",
+    "attachmentsNotSupported": "暂不支持下载邮件附件",
     "noAttachments": "没有附件",
     "download": "下载",
-    "videoNotSupported": "你的浏览器不支持视频播放",
-    "audioNotSupported": "你的浏览器不支持音频播放",
+    "videoNotSupported": "您的浏览器不支持视频播放",
+    "audioNotSupported": "您的浏览器不支持音频播放",
     "noSubject": "无主题",
     "noContent": "无内容",
     "emptyInbox": "收件箱为空",
-    "waitingForEmails": "正在等待新邮件...",
+    "waitingForEmails": "正在等待接收邮件...",
     "refreshing": "正在刷新...",
     "deleteSuccess": "邮件删除成功",
     "deleteFailed": "邮件删除失败",
     "fetchFailed": "获取邮件失败",
     "notFound": "邮件不存在或已被删除",
     "selectEmailPrompt": "请选择一封邮件查看详情",
+    "message": "封邮件",
+    "messages": "封邮件"
+  },
+  "settings": {
+    "language": "语言",
+    "toggleTheme": "切换主题"
+  },
+  "errors": {
+    "generic": "发生错误，请稍后重试。",
+    "notFound": "请求的资源不存在"
+  },
+  "intro": {
+    "features": {
+      "title": "核心功能",
+      "privacy": {
+        "title": "隐私保护",
+        "description": "无需注册，不收集个人信息，完全匿名使用。"
+      },
+      "temporary": {
+        "title": "临时邮箱",
+        "description": "邮箱有效期为24小时，到期后自动删除，有效避免垃圾邮件骚扰。"
+      },
+      "anonymous": {
+        "title": "匿名接收邮件",
+        "description": "保护您的真实邮箱地址，避免个人信息泄露和不必要的邮件骚扰。"
+      },
+      "instant": {
+        "title": "即时创建",
+        "description": "只需点击一次，即可快速生成临时邮箱地址，创建后立即使用。"
+      }
+    },
+    "useCases": {
+      "title": "使用场景",
+      "verification": {
+        "title": "一次性验证",
+        "description": "用于接收验证码、确认邮件及其他临时邮件。"
+      },
+      "downloads": {
+        "title": "软件下载",
+        "description": "下载软件或访问在线资源时，避免接收营销推广邮件。"
+      },
+      "testing": {
+        "title": "测试与开发",
+        "description": "适用于开发测试和邮件验证等场景。"
+      }
+    },
+    "security": {
+      "title": "安全提示",
+      "warning1": "请勿使用本服务接收重要或敏感信息。临时邮箱无法保证数据安全。",
+      "warning2": "邮件内容可能被他人访问，请勿在邮件中包含个人隐私或敏感信息。",
+      "warning3": "邮件将在24小时后自动删除，请及时保存重要信息。"
+    },
+    "faq": {
+      "title": "常见问题",
+      "q1": {
+        "question": "邮箱地址的有效期是多久？",
+        "answer": "所有邮箱地址的有效期均为24小时，到期后将自动删除。"
+      },
+      "q2": {
+        "question": "可以发送邮件吗？",
+        "answer": "本服务目前仅支持接收邮件，暂不支持发送邮件。"
+      },
+      "q3": {
+        "question": "邮件内容安全吗？",
+        "answer": "所有邮件内容仅在有效期内保存，到期后将自动删除。请及时查看并保存重要信息。"
+      }
+    }
+  },
+  "terms": {
+    "title": "服务条款",
+    "subtitle": "使用本临时邮箱服务前，请仔细阅读以下条款。使用本服务即表示您同意遵守这些条款。",
+    "section1": {
+      "title": "1. 服务说明",
+      "item1": "本服务为用户提供临时匿名邮箱地址，用于接收电子邮件、验证码及其他信息。",
+      "item2": "所有邮箱地址及邮件内容均为临时存储，到期后自动删除。已删除的数据无法恢复。"
+    },
+    "section2": {
+      "title": "2. 用户责任",
+      "item1": "用户必须遵守所有适用的法律法规，不得利用本服务从事任何违法、违规或有害活动。",
+      "item2": "用户应自行承担使用本服务所产生的全部风险及相关责任。"
+    },
+    "section3": {
+      "title": "3. 禁止行为",
+      "item1": "禁止利用本服务发送或接收垃圾邮件、恶意软件、钓鱼信息或其他违法内容。",
+      "item2": "禁止利用本服务进行骚扰、欺诈、侵犯他人隐私或侵犯知识产权等行为。",
+      "item3": "禁止尝试攻击、干扰或破坏本服务的正常运行。"
+    },
+    "section4": {
+      "title": "4. 免责声明",
+      "item1": "本服务是一个免费开源项目，按“现状”提供，不对服务的可用性、稳定性或数据完整性作出任何保证。",
+      "item2": "对于因使用本服务而产生的任何直接或间接损失，开发者不承担相关责任。"
+    },
+    "section5": {
+      "title": "5. 服务变更与终止",
+      "item1": "我们保留随时修改、暂停或终止本服务任何部分的权利，且无需提前通知。",
+      "item2": "对于违反本服务条款的用户，我们有权限制或终止其访问权限。"
+    },
+    "section6": {
+      "title": "6. 适用法律",
+      "item1": "本服务条款的解释与适用，应遵循该开源项目托管所在地适用的法律法规。"
+    },
+    "section7": {
+      "title": "7. 条款变更",
+      "item1": "我们保留随时更新本服务条款的权利。任何重大变更都将在网站上进行显著公告。"
+    },
+    "conclusion": "感谢您使用0Email临时邮箱服务！"
+  },
+  "about": {
+    "title": "关于我们",
+    "subtitle": "了解0Email临时邮箱服务的项目背景与设计理念。",
+    "intro": {
+      "title": "项目介绍",
+      "content": "0Email是一款开源临时邮箱服务，旨在为用户提供安全、便捷的临时邮箱解决方案。我们致力于保护用户隐私，帮助用户避免不必要的垃圾邮件骚扰。"
+    },
+    "features": {
+      "title": "核心功能",
+      "free": {
+        "title": "完全免费",
+        "desc": "无需注册，无需付费，所有功能均可免费使用。"
+      },
+      "instant": {
+        "title": "即时生成",
+        "desc": "只需点击一次，即可生成临时邮箱地址并立即开始使用。"
+      },
+      "autodestroy": {
+        "title": "自动删除",
+        "desc": "邮箱地址将在24小时后自动删除，保护您的隐私安全。"
+      },
+      "realtime": {
+        "title": "实时接收邮件",
+        "desc": "支持实时接收邮件，并提供自动刷新功能。"
+      },
+      "opensource": {
+        "title": "开源透明",
+        "desc": "项目代码完全开源，公开透明，值得信赖。"
+      }
+    },
+    "usecases": {
+      "title": "使用场景",
+      "registration": "网站注册验证",
+      "download": "下载验证",
+      "temporary": "临时通信",
+      "spam": "避免垃圾邮件"
+    },
+    "tech": {
+      "title": "技术架构",
+      "intro": "0Email采用现代化技术栈构建：",
+      "frontend": {
+        "title": "前端技术",
+        "desc": "React + TypeScript + Tailwind CSS"
+      },
+      "backend": {
+        "title": "后端技术",
+        "desc": "Hono.js + Cloudflare Workers"
+      },
+      "email": {
+        "title": "邮件服务",
+        "desc": "基于Cloudflare Email Routing，提供免费且稳定的临时邮箱服务。"
+      },
+      "storage": {
+        "title": "数据存储",
+        "desc": "采用内存存储，并通过定时任务自动清理数据。"
+      }
+    },
+    "opensource": {
+      "title": "开源项目",
+      "intro": "0Email是一个完全开源的项目，采用MIT许可证。我们欢迎社区成员参与贡献、提出建议和反馈问题。",
+      "github": {
+        "title": "GitHub代码仓库"
+      },
+      "license": {
+        "title": "开源许可证",
+        "desc": "MIT许可证"
+      },
+      "contribute": {
+        "title": "参与贡献",
+        "desc": "欢迎提交Pull Request（代码合并请求）和Issue（问题反馈）。"
+      }
+    },
+    "contact": {
+      "title": "联系我们",
+      "intro": "如果您在使用过程中遇到任何问题，或者有任何建议和意见，欢迎通过以下方式联系我们：",
+      "github": {
+        "title": "GitHub问题反馈",
+        "desc": "您可以在项目代码仓库中提交Issue。"
+      },
+      "email": {
+        "title": "联系邮箱"
+      }
+    },
+    "conclusion": "感谢您选择0Email临时邮箱服务！"
+  },
+  "privacy": {
+    "title": "隐私政策",
+    "intro": "我们高度重视您的隐私。本隐私政策将说明我们如何收集、使用和保护您的信息。",
+    "section1": {
+      "title": "信息收集",
+      "item1": "我们不要求用户注册，也不要求用户提供个人信息。",
+      "item2": "我们不会收集用户的姓名、电子邮箱地址或其他可识别个人身份的信息。",
+      "item3": "我们可能会收集匿名使用统计数据，例如访问次数和使用时长，以帮助我们改善服务质量。"
+    },
+    "section2": {
+      "title": "信息使用",
+      "item1": "临时邮箱地址仅用于接收电子邮件，不会用于其他用途。",
+      "item2": "我们不会向第三方出售、交换或转让您的任何信息。",
+      "item3": "匿名统计信息仅用于分析和改进我们的服务。"
+    },
+    "section3": {
+      "title": "数据存储",
+      "item1": "所有邮件内容均临时存储在内存中，不会永久保存到磁盘。",
+      "item2": "邮箱地址及其邮件内容将在24小时后自动删除，删除后无法恢复。",
+      "item3": "我们不会保留任何用户数据的备份。"
+    },
+    "section4": {
+      "title": "第三方服务",
+      "item1": "本网站可能使用Google Analytics等第三方统计工具，以了解网站的使用情况。",
+      "item2": "这些第三方服务拥有各自的隐私政策，建议您查阅相关政策。",
+      "item3": "对于第三方服务的隐私保护行为，我们不承担相关责任。"
+    },
+    "section5": {
+      "title": "Cookie（浏览器缓存）",
+      "item1": "我们可能使用Cookie来改善用户体验，例如记住您的语言偏好设置。",
+      "item2": "您可以通过浏览器设置禁用Cookie，但这可能会影响网站部分功能的正常使用。",
+      "item3": "我们不会使用Cookie追踪能够识别个人身份的信息。"
+    },
+    "section6": {
+      "title": "安全措施",
+      "item1": "我们采取适当的技术和管理措施，以保护数据安全。",
+      "item2": "所有数据传输均通过HTTPS加密。",
+      "item3": "尽管我们努力保护您的数据安全，但无法保证绝对安全。"
+    },
+    "section7": {
+      "title": "政策更新",
+      "item1": "我们可能会不定期更新本隐私政策。",
+      "item2": "任何重大变更都将在网站上进行显著公告。",
+      "item3": "继续使用本服务即表示您接受更新后的隐私政策。"
+    },
+    "section8": {
+      "title": "联系我们",
+      "item1": "如果您对本隐私政策有任何疑问，请通过以下邮箱联系我们：huangyi@rvxy.com。"
+    },
+    "conclusion": "感谢您信任并使用0Email临时邮箱服务！"
+  }
+}
+```
