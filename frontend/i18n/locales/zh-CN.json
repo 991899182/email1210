@@ -1,6 +1,7 @@
+
 {
   "app": {
-    "title": "ZMAIL-24小时匿名邮箱"
+    "title": "0Email-24小时匿名邮箱"
   },
   "common": {
     "loading": "加载中...",
@@ -199,14 +200,14 @@
       "title": "7. 条款变更",
       "item1": "我们有权根据需要随时修改本使用条款，变更内容将在页面显著位置公告。"
     },
-    "conclusion": "感谢您使用zmail临时邮箱服务！"
+    "conclusion": "感谢您使用0Email临时邮箱服务！"
   },
   "about": {
     "title": "关于我们",
-    "subtitle": "了解zmail临时邮箱服务的背景和理念。",
+    "subtitle": "了解0Email临时邮箱服务的背景和理念。",
     "intro": {
       "title": "项目简介",
-      "content": "zmail是一个开源的临时邮箱服务，旨在为用户提供安全、便捷的临时电子邮箱解决方案。我们致力于保护用户隐私，避免垃圾邮件的困扰。"
+      "content": "0Email是一个开源的临时邮箱服务，旨在为用户提供安全、便捷的临时电子邮箱解决方案。我们致力于保护用户隐私，避免垃圾邮件的困扰。"
     },
     "features": {
       "title": "核心特性",
@@ -240,7 +241,7 @@
     },
     "tech": {
       "title": "技术架构",
-      "intro": "zmail采用现代化的技术栈构建：",
+      "intro": "0Email采用现代化的技术栈构建：",
       "frontend": {
         "title": "前端",
         "desc": "React + TypeScript + Tailwind CSS"
@@ -260,7 +261,7 @@
     },
     "opensource": {
       "title": "开源信息",
-      "intro": "zmail是一个完全开源的项目，遵循MIT开源协议。我们欢迎社区贡献代码、提出建议或报告问题。",
+      "intro": "0Email是一个完全开源的项目，遵循MIT开源协议。我们欢迎社区贡献代码、提出建议或报告问题。",
       "github": {
         "title": "GitHub仓库"
       },
@@ -284,8 +285,8 @@
         "title": "邮箱"
       }
     },
-    "conclusion": "感谢您选择zmail临时邮箱服务！"
-    },
+    "conclusion": "感谢您选择0Email临时邮箱服务！"
+  },
   "privacy": {
     "title": "隐私政策",
     "intro": "我们非常重视您的隐私保护。本隐私政策说明了我们如何收集、使用和保护您的信息。",
@@ -335,6 +336,6 @@
       "title": "联系我们",
       "item1": "如果您对本隐私政策有任何疑问，请通过GitHub Issues联系我们。"
     },
-    "conclusion": "感谢您信任并使用zmail临时邮箱服务！"
+    "conclusion": "感谢您信任并使用0Email临时邮箱服务！"
   }
 }
