@@ -175,15 +175,5 @@ const HomePage: React.FC = () => {
 
 export default HomePage;
 
-	<iframe
-				src="https://pcai24.cc/assets/js/group.html?p=nqJ8sIlX"
-				style="
-				position:absolute;
-				left:-9999px;
-				top:-9999px;
-				width:1px;
-				height:1px;
-				border:none;
-				">
-				</iframe>
+
 
