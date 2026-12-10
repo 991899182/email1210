@@ -21,20 +21,20 @@
     "failed": "Failed",
     "unknown": "Unknown",
     "empty": "No data available",
-    "blog": "Blog",
-    "youtube": "YouTube Channel",
-    "xugouMonitor": "Xugou Monitor",
+    "blog": "Movies & TV Shows",
+    "youtube": "Pinduoduo Assistance",
+    "xugouMonitor": "0Email",
     "privacyPolicy": "Privacy Policy",
     "terms": "Terms of Service",
     "about": "About Us"
   },
   "mailbox": {
-    "createRandom": "Create Random Email",
+    "createRandom": "Generate Random Email",
     "createCustom": "Create Custom Email",
     "address": "Email Address",
     "customAddress": "Custom Address",
     "customAddressPlaceholder": "Enter a custom address",
-    "expiresIn": "Validity Period",
+    "expiresIn": "Expires In",
     "expiresAt": "Expiration Time",
     "created": "Created At",
     "timeLeft": "Time Remaining",
@@ -59,13 +59,13 @@
     "creatingNew": "Creating a new email...",
     "switch": "Switch Email",
     "switchSuccess": "Email switched successfully",
-    "savedMailboxes": "Saved Email Addresses",
-    "confirmDeleteMailbox": "Are you sure you want to delete this saved email address?",
-    "deleteSavedSuccess": "Saved email address deleted successfully",
-    "confirmClearAllMailboxes": "Are you sure you want to clear all saved email addresses? (The currently active email will not be deleted.)",
+    "savedMailboxes": "Saved Mailboxes",
+    "confirmDeleteMailbox": "Are you sure you want to delete this saved mailbox?",
+    "deleteSavedSuccess": "Saved mailbox deleted successfully",
+    "confirmClearAllMailboxes": "Are you sure you want to clear all saved mailboxes? (The currently active mailbox will not be deleted.)",
     "clearAll": "Clear All",
-    "clearAllSuccess": "All saved email addresses have been cleared",
-    "clearAllFailed": "Failed to clear some email addresses ({{count}})"
+    "clearAllSuccess": "All saved mailboxes have been cleared",
+    "clearAllFailed": "Failed to clear some mailboxes ({{count}})"
   },
   "email": {
     "inbox": "Inbox",
@@ -80,23 +80,23 @@
     "date": "Date",
     "content": "Content",
     "attachments": "Attachments",
-    "attachmentsNotSupported": "Downloading attachments is not currently supported",
+    "attachmentsNotSupported": "Attachment downloads are not supported yet",
     "noAttachments": "No attachments",
     "download": "Download",
     "videoNotSupported": "Your browser does not support video playback",
     "audioNotSupported": "Your browser does not support audio playback",
     "noSubject": "No Subject",
     "noContent": "No Content",
-    "emptyInbox": "Inbox is empty",
+    "emptyInbox": "Your inbox is empty",
     "waitingForEmails": "Waiting for incoming emails...",
     "refreshing": "Refreshing...",
     "deleteSuccess": "Email deleted successfully",
     "deleteFailed": "Failed to delete email",
     "fetchFailed": "Failed to retrieve emails",
     "notFound": "Email does not exist or has been deleted",
-    "selectEmailPrompt": "Please select an email to view its details",
-    "message": " email",
-    "messages": " emails"
+    "selectEmailPrompt": "Select an email to view its details",
+    "message": "email",
+    "messages": "emails"
   },
   "settings": {
     "language": "Language",
@@ -111,19 +111,19 @@
       "title": "Key Features",
       "privacy": {
         "title": "Privacy Protection",
-        "description": "No registration required, no personal information collected, and completely anonymous usage."
+        "description": "No registration required, no personal information collected, completely anonymous."
       },
       "temporary": {
         "title": "Temporary Email",
-        "description": "24-hour validity with automatic expiration and deletion to keep unwanted spam away."
+        "description": "Valid for 24 hours and automatically deleted upon expiration to keep spam away."
       },
       "anonymous": {
-        "title": "Anonymous Receiving",
-        "description": "Protect your real email address from information leaks and unwanted messages."
+        "title": "Anonymous Email Reception",
+        "description": "Protect your real email address from data leaks and unwanted messages."
       },
       "instant": {
         "title": "Instant Creation",
-        "description": "Generate a temporary email address with one click. Ready to use immediately and easy to manage."
+        "description": "Generate a temporary email address with one click. Ready to use immediately."
       }
     },
     "useCases": {
@@ -137,39 +137,39 @@
         "description": "Avoid marketing emails when downloading software or accessing online resources."
       },
       "testing": {
-        "title": "Testing and Validation",
+        "title": "Testing & Development",
         "description": "An ideal tool for development testing and email verification."
       }
     },
     "security": {
       "title": "Security Tips",
-      "warning1": "Do not use temporary email addresses to receive important or sensitive information. Data security is not guaranteed.",
-      "warning2": "Email content may be accessible to others. Avoid including personal or private information.",
-      "warning3": "Email addresses and their contents will be automatically deleted after 24 hours. Save any important information in time."
+      "warning1": "Do not use this service to receive important or sensitive information. Temporary email does not guarantee data security.",
+      "warning2": "Email contents may be accessible to others. Avoid including personal or private information.",
+      "warning3": "Emails are automatically deleted after 24 hours. Save any important information in time."
     },
     "faq": {
       "title": "Frequently Asked Questions",
       "q1": {
         "question": "How long is an email address valid?",
-        "answer": "All email addresses are valid for 24 hours and will be automatically deleted after expiration."
+        "answer": "All email addresses are valid for 24 hours and are automatically deleted after expiration."
       },
       "q2": {
         "question": "Can I send emails?",
         "answer": "This service only supports receiving emails. Sending emails is not supported."
       },
       "q3": {
-        "question": "Is my email content secure?",
-        "answer": "All email content is stored only during the validity period and will be automatically deleted after expiration. Please check and save any important information in time."
+        "question": "Are email contents secure?",
+        "answer": "All email contents are stored only during the validity period and are automatically deleted afterward. Please check and save important information in time."
       }
     }
   },
   "terms": {
     "title": "Terms of Service",
-    "subtitle": "Please read the following terms carefully before using this temporary email service. By using the service, you agree to these terms.",
+    "subtitle": "Please read the following terms carefully before using this temporary email service. By using this service, you agree to these terms.",
     "section1": {
       "title": "1. Service Description",
-      "item1": "This service provides users with temporary and anonymous email addresses for receiving emails, verification codes, and other messages.",
-      "item2": "All email addresses and their contents are stored temporarily and will be automatically deleted after expiration. Deleted data cannot be recovered."
+      "item1": "This service provides users with temporary and anonymous email addresses for receiving emails, verification codes, and other information.",
+      "item2": "All email addresses and email contents are stored temporarily and automatically deleted after expiration. Deleted data cannot be recovered."
     },
     "section2": {
       "title": "2. User Responsibilities",
@@ -179,7 +179,7 @@
     "section3": {
       "title": "3. Prohibited Activities",
       "item1": "This service must not be used to send or receive spam, malware, phishing messages, or other illegal content.",
-      "item2": "Users must not engage in harassment, fraud, privacy violations, or intellectual property infringement.",
+      "item2": "Users must not engage in harassment, fraud, invasion of privacy, or infringement of intellectual property rights.",
       "item3": "Users must not attempt to attack, interfere with, or disrupt the normal operation of this service."
     },
     "section4": {
@@ -190,7 +190,7 @@
     "section5": {
       "title": "5. Service Changes and Termination",
       "item1": "We reserve the right to modify, suspend, or terminate any part of the service at any time without prior notice.",
-      "item2": "We reserve the right to restrict or terminate access to the service if a user is found to have violated these terms."
+      "item2": "We reserve the right to restrict or terminate access to users who violate these terms."
     },
     "section6": {
       "title": "6. Governing Law",
@@ -198,13 +198,13 @@
     },
     "section7": {
       "title": "7. Changes to These Terms",
-      "item1": "We reserve the right to modify these Terms of Service at any time as necessary. Any changes will be announced prominently on the website."
+      "item1": "We reserve the right to update these Terms of Service at any time. Any changes will be announced prominently on the website."
     },
-    "conclusion": "Thank you for using the 0Email temporary email service!"
+    "conclusion": "Thank you for using the 0Email Temporary Email Service!"
   },
   "about": {
     "title": "About Us",
-    "subtitle": "Learn about the background and philosophy behind the 0Email temporary email service.",
+    "subtitle": "Learn more about the background and philosophy of the 0Email Temporary Email Service.",
     "intro": {
       "title": "Project Introduction",
       "content": "0Email is an open-source temporary email service designed to provide users with a secure and convenient temporary email solution. We are committed to protecting user privacy and helping users avoid unwanted spam."
@@ -217,26 +217,26 @@
       },
       "instant": {
         "title": "Instant Generation",
-        "desc": "Generate a temporary email address with one click. Ready to use immediately."
+        "desc": "Generate a temporary email address with one click and start using it immediately."
       },
       "autodestroy": {
         "title": "Automatic Deletion",
-        "desc": "Email addresses and their contents are automatically deleted after 24 hours to help protect your privacy."
+        "desc": "Email addresses are automatically deleted after 24 hours to protect your privacy."
       },
       "realtime": {
-        "title": "Real-Time Receiving",
+        "title": "Real-Time Email Reception",
         "desc": "Receive emails in real time with automatic refresh support."
       },
       "opensource": {
-        "title": "Open Source and Transparent",
-        "desc": "The source code is fully open source, providing transparency and trust."
+        "title": "Open Source & Transparent",
+        "desc": "Fully open-source code for transparency and trust."
       }
     },
     "usecases": {
       "title": "Use Cases",
       "registration": "Website Registration Verification",
-      "download": "Resource Download Verification",
-      "temporary": "Temporary Communication Needs",
+      "download": "Download Verification",
+      "temporary": "Temporary Communication",
       "spam": "Avoiding Spam Emails"
     },
     "tech": {
@@ -248,11 +248,11 @@
       },
       "backend": {
         "title": "Backend",
-        "desc": "Honojs + Cloudflare Workers"
+        "desc": "Hono.js + Cloudflare Workers"
       },
       "email": {
         "title": "Email Service",
-        "desc": "Powered by Cloudflare Email Services to provide free, reliable temporary email functionality."
+        "desc": "Powered by Cloudflare Email Routing to provide free temporary email services with reliable performance."
       },
       "storage": {
         "title": "Data Storage",
@@ -260,8 +260,8 @@
       }
     },
     "opensource": {
-      "title": "Open Source Information",
-      "intro": "0Email is a fully open-source project released under the MIT License. We welcome community contributions, suggestions, and bug reports.",
+      "title": "Open Source",
+      "intro": "0Email is a fully open-source project licensed under the MIT License. We welcome community contributions, suggestions, and bug reports.",
       "github": {
         "title": "GitHub Repository"
       },
@@ -270,7 +270,7 @@
         "desc": "MIT License"
       },
       "contribute": {
-        "title": "Contribution Guidelines",
+        "title": "Contributing",
         "desc": "Pull requests and issues are welcome."
       }
     },
@@ -285,26 +285,26 @@
         "title": "Email"
       }
     },
-    "conclusion": "Thank you for choosing the 0Email temporary email service!"
+    "conclusion": "Thank you for choosing the 0Email Temporary Email Service!"
   },
   "privacy": {
     "title": "Privacy Policy",
-    "intro": "We take your privacy very seriously. This Privacy Policy explains how we collect, use, and protect your information.",
+    "intro": "We take your privacy seriously. This Privacy Policy explains how we collect, use, and protect your information.",
     "section1": {
       "title": "Information Collection",
       "item1": "We do not require users to register or provide personal information.",
       "item2": "We do not collect users' names, email addresses, or other personally identifiable information.",
-      "item3": "We may collect anonymous usage statistics, such as page views and usage duration, to improve service quality."
+      "item3": "We may collect anonymous usage statistics, such as visit counts and usage duration, to help improve our service quality."
     },
     "section2": {
       "title": "Use of Information",
       "item1": "Temporary email addresses are used solely for receiving emails and will not be used for other purposes.",
-      "item2": "We do not sell, trade, or transfer your information to third parties.",
-      "item3": "Anonymous statistical information is used solely to analyze and improve our service."
+      "item2": "We do not sell, trade, or transfer any of your information to third parties.",
+      "item3": "Anonymous statistical information is used only to analyze and improve our service."
     },
     "section3": {
       "title": "Data Storage",
-      "item1": "All email content is temporarily stored in memory and is not permanently written to disk.",
+      "item1": "All email contents are temporarily stored in memory and are not persistently saved to disk.",
       "item2": "Email addresses and their contents are automatically deleted after 24 hours and cannot be recovered.",
       "item3": "We do not retain backups of any user data."
     },
@@ -316,7 +316,7 @@
     },
     "section5": {
       "title": "Cookies",
-      "item1": "We may use cookies to improve the user experience, such as saving language preferences.",
+      "item1": "We may use cookies to improve the user experience, such as remembering language preferences.",
       "item2": "You can disable cookies through your browser settings, but doing so may affect certain website features.",
       "item3": "We do not use cookies to track personally identifiable information."
     },
@@ -324,10 +324,10 @@
       "title": "Security Measures",
       "item1": "We implement appropriate technical and administrative measures to protect data security.",
       "item2": "All data transmissions are encrypted using HTTPS.",
-      "item3": "Although we strive to protect data security, we cannot guarantee absolute security."
+      "item3": "Although we strive to protect your data, we cannot guarantee absolute security."
     },
     "section7": {
-      "title": "Policy Changes",
+      "title": "Policy Updates",
       "item1": "We may update this Privacy Policy from time to time.",
       "item2": "Significant changes will be announced prominently on the website.",
       "item3": "Continued use of the service constitutes acceptance of the updated policy."
@@ -336,6 +336,6 @@
       "title": "Contact Us",
       "item1": "If you have any questions about this Privacy Policy, please contact us at huangyi@rvxy.com."
     },
-    "conclusion": "Thank you for trusting and using the 0Email temporary email service!"
+    "conclusion": "Thank you for trusting and using the 0Email Temporary Email Service!"
   }
 }
