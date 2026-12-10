@@ -41,30 +41,30 @@ const Footer: React.FC<FooterProps> = ({ onShowInfo }) => {
           </div>
           <div className="flex justify-center items-center space-x-4">
             <a
-              href="https://ajielu.vercel.app"
+              href="https://www.qj00.com"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-primary transition-colors"
             >
-              <i className="fas fa-blog mr-1"></i>
+              {/* <i className="fas fa-blog mr-1"></i> */}
               {t("common.blog")}
             </a>
             <a
-              href="https://www.youtube.com/@zaunist"
+              href="https://www.pxx1.com"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-primary transition-colors"
             >
-              <i className="fab fa-youtube mr-1"></i>
+              {/* <i className="fab fa-youtube mr-1"></i> */}
               {t("common.youtube")}
             </a>
             <a
-              href="https://xugou.mdzz.uk"
+              href="https://0email.shop"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-primary transition-colors"
             >
-              <i className="fas fa-chart-line mr-1"></i>
+              {/* <i className="fas fa-chart-line mr-1"></i> */}
               {t("common.xugouMonitor")}
             </a>
           </div>
