@@ -42,13 +42,13 @@ const Header: React.FC<HeaderProps> = ({
   return (
     <header className="border-b">
       <Container>
-        <div className="flex items-center justify-between py-3">
-          <Link to="/" className="text-2xl font-bold">
+        <div className="flex flex-col items-center gap-2 py-3 sm:flex-row sm:justify-between">
+          <Link to="/" className="text-xl font-bold text-center sm:text-2xl">
             {t('app.title')}
           </Link>
           
           {mailbox && (
-            <div className="flex items-center bg-muted/70 rounded-md px-3 py-1.5">
+            <div className="flex items-center justify-center bg-muted/70 rounded-md px-3 py-1.5 max-w-full">
               <HeaderMailbox 
                 mailbox={mailbox} 
                 onMailboxChange={onMailboxChange}
@@ -60,7 +60,6 @@ const Header: React.FC<HeaderProps> = ({
                 {/* 在这里添加主题切换组件 */}
                 <ThemeSwitcher />
                 <LanguageSwitcher />
-             
               </div>
             </div>
           )}
