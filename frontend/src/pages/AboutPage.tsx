@@ -51,7 +51,7 @@ const AboutPage: React.FC = () => {
         <p>{t('about.contact.intro')}</p>
         <ul>
           <li><strong>{t('about.contact.github.title')}</strong>：{t('about.contact.github.desc')}</li>
-          <li><strong>{t('about.contact.email.title')}</strong>：huangyi@rvxy.com</li>
+          <li><strong>{t('about.contact.email.title')}</strong>：y.bz@foxmail.com</li>
         </ul>
         
         <p className="text-center mt-10">{t('about.conclusion')}</p>
